@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mann Battery | Car Battery Service in Pune & Mumbai</title>
+
+<meta name="description" content="Mann Battery provides fast car battery replacement, bike battery service, and inverter battery solutions in Pune & Mumbai. 24/7 support and doorstep service.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: rgba(0,0,0,0.8);
+    position: sticky;
+    top: 0;
+}
+
+header h1 { color: #22c55e; }
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg,#020617,#0ea5e9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h2 { font-size: 42px; }
+
+.btn {
+    background: #22c55e;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+section { padding: 70px 8%; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.city {
+    background: #020617;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: grid;
+    gap: 10px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mann Battery</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#cities">Locations</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Fast Car Battery Service in Pune & Mumbai</h2>
+        <p>24/7 Doorstep Battery Replacement | Car | Bike | Inverter</p>
+        <button class="btn" onclick="scrollToContact()">Book Now</button>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Car Battery Replacement</h3>
+            <p>Quick and reliable car battery service with doorstep installation.</p>
+        </div>
+        <div class="card">
+            <h3>Bike Battery Service</h3>
+            <p>Affordable bike battery replacement with expert technicians.</p>
+        </div>
+        <div class="card">
+            <h3>Inverter Battery</h3>
+            <p>Long-lasting inverter batteries with fast installation support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="cities">
+    <h2>Service Areas</h2>
+
+    <div class="city">
+        <h3>Pune Battery Service</h3>
+        <p>Best car battery replacement in Pune with quick response time and doorstep support.</p>
+        <a href="https://www.google.com/maps" target="_blank">View on Google</a>
+    </div>
+
+    <div class="city">
+        <h3>Mumbai Battery Service</h3>
+        <p>Reliable battery services in Mumbai for cars, bikes, and inverters.</p>
+        <a href="https://www.google.com/maps" target="_blank">View on Google</a>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Book Battery Service</h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <select required>
+            <option>Select City</option>
+            <option>Pune</option>
+            <option>Mumbai</option>
+        </select>
+        <select required>
+            <option>Battery Type</option>
+            <option>Car Battery</option>
+            <option>Bike Battery</option>
+            <option>Inverter Battery</option>
+        </select>
+        <button class="btn">Submit</button>
+    </form>
+</section>
+
+<section>
+    <h2 style="text-align:center;">Customer Reviews</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;padding:20px;">
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Excellent car battery replacement service. Very fast and professional.</p>
+            <strong>- Rahul, Pune</strong>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Quick response and affordable inverter battery service in Mumbai.</p>
+            <strong>- Amit, Mumbai</strong>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Best battery service near me. Technician arrived within 30 minutes.</p>
+            <strong>- Neha, Pune</strong>
+        </div>
+
+    </div>
+</section>
+<a href="https://www.google.com/maps/dir//Mann+Battery+VIMAN+NAGAR,+Shop+Number+No-5,+Maaigold+Building,+Sakore+Nagar,+Viman+Nagar,+Pune,+Maharashtra+411014/@29.1491585,75.7022454,9z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bc2c15be16f397b:0x283c7f692ca3bf2f!2m2!1d73.9142243!2d18.5640605?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D">View Pune Location</a>
+
+<!--<a href="https://g.page/r/YOUR-GMB-LINK-MUMBAI" target="_blank">View Mumbai Location</a>-->
+
+<footer>
+    <p>© 2026 Mann Battery | Serving Pune & Mumbai</p>
+</footer>
+
+<!-- WhatsApp (Replace number) -->
+<a href="https://wa.me/8530114411" class="whatsapp">💬</a>
+
+<script>
+function submitForm(e){
+    e.preventDefault();
+    alert("Request submitted! We will contact you soon.");
+}
+
+function scrollToContact(){
+    document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
